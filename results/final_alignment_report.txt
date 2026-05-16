@@ -1,0 +1,3 @@
+Definitive Local Gene Comparison
+Comparison: LC927426.1 vs LC927426.1
+Sequence Identity: 100.00%
